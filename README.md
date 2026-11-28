@@ -13,7 +13,7 @@ Fabric-Client-Mod (Minecraft 26.3), um Mod-Erkennung von Servern zu testen.
 ```sh
 sh build.sh
 ```
-Braucht JDK 21+ und das `sponge-mixin`-JAR (Pfad in `build.sh`). Kein Gradle nötig, da MC 26.x unobfuskiert ist.
+Braucht JDK 21+ und curl; das `sponge-mixin`-JAR lädt das Skript selbst. Kein Gradle nötig, da MC 26.x unobfuskiert ist.
 
 ## Lizenz
 MIT. ExploitPreventer unter eigener MIT-Lizenz (`LICENSE_ExploitPreventer` im eingebetteten JAR).
