@@ -4,7 +4,7 @@ Fabric-Client-Mod (Minecraft 26.3), um Mod-Erkennung von Servern zu testen.
 
 - **Plugin-Channels:** meldet dem Server nur `minecraft:*` und die Namespaces aus `config/hidemods.txt` (Standard: `minecraft`, `voicechat`). Alles andere wird versteckt und als `[hidemods] versteckt: …` geloggt.
 - **Client-Brand:** `vanilla` statt `fabric`.
-- **Sign-Translation-Exploit:** enthält [ExploitPreventer](https://modrinth.com/mod/exploitpreventer) (MIT, NikOverflow) per Jar-in-Jar.
+- **Sign-Translation-Exploit:** enthält [ExploitPreventer](https://modrinth.com/mod/exploitpreventer) (MIT, NikOverflow) per Jar-in-Jar. Versteckte Mods gibt hidemods dort ebenfalls nicht frei (sonst würde EP Mods mit Netzwerk-Code durchlassen).
 
 ## Installation
 `hidemods.jar` aus den Releases in den `mods`-Ordner legen. Braucht Fabric API.

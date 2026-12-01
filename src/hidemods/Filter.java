@@ -21,6 +21,11 @@ public final class Filter {
 		}
 	}
 
+	// fabric-* bleibt erlaubt: Vanilla-Clients mit Fabric-API-Defaults von ExploitPreventer.
+	public static boolean allowsMod(String mod) {
+		return ALLOW.contains(mod) || mod.startsWith("fabric");
+	}
+
 	public static <T> Set<T> apply(Collection<T> channels) {
 		Set<T> out = new LinkedHashSet<>();
 		for (T id : channels) {
